@@ -4,7 +4,7 @@ This wiki serves as a central hub for information related to our automated serve
 
 ## How to Use the Wiki
 
-1. **Navigate Pages:** Use the left menu or the search function at the top to find specific information.
+1. **Navigate Pages:** Use the right menu or the search function at the top to find specific information.
 
 2. **Read Entries:** Click on the links to open individual wiki pages and view their content.
 
